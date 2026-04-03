@@ -1,0 +1,7 @@
+Python is a popular, high-level, and versatile programming language known for its simple, English-like syntax and emphasis on code readability. It was created by Guido van Rossum and released in 1991. 
+
+     Key Features
+     Easy to Learn: Python's design prioritizes readability, making it an ideal first language for beginners with no prior coding experience.
+     Interpreted Language: Code is executed line by line on an interpreter system (specifically, the default CPython interpreter is written in C) rather than compiled all at once, which makes debugging easier and allows for rapid prototyping.
+     Dynamically Typed: You do not need to declare variable types explicitly; Python determines them at runtime, allowing for flexible code.
+     Object-OrientOriented: Python supports multiple programming paradigms, including procedural, object-oriented, and functional programming.
